@@ -42,7 +42,7 @@
 
 *  `/acdemicdean/deletecourse`
    * 删除某学院课程
-   * 参数number（collegeId学院id从后台读取）
+   * 参数courseid（collegeId学院id从后台读取）
    * 返回值true,false
 
 *  `/acdemicdean/setcoursemaster`
