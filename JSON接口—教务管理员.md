@@ -21,8 +21,8 @@
    * [{"id":1,"sn":"1111","name":"111111","password":null,"sex":null,"avatarid":null,"tel":null,"qq":null,"email":null,"regdate":null,"roleid":null,"collegeid":0}]
 
 *  `/acdemicdean/getallteacher`
-   * 列出所有教师
-   * 无参数
+   * 列出本学院所有教师
+   * 无参数（collegeId学院id从后台取）
    * 返回值json
    * 举例：
    * [{"id":1,"sn":"1111","name":"111111","password":null,"sex":null,"avatarid":null,"tel":null,"qq":null,"email":null,"regdate":null,"roleid":null,"collegeid":0},{"id":2,"sn":"2222","name":"222222","password":null,"sex":null,"avatarid":null,"tel":null,"qq":null,"email":null,"regdate":null,"roleid":null,"collegeid":0}]
