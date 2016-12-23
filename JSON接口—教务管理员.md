@@ -57,12 +57,12 @@
    * 参数term, courseid, mastersn（collegeId学院id从后台取）
    * 返回值true,false
 
-*  **`/acdemicdean/setcourseteacher`**有更新
+*  **`/acdemicdean/setcourseteacher`**> 有更新
    * 设置某课由谁来教 或 设置某老师教什么课,并设置这门课这位老师下面的班级数
    * 参数termcourseid, teachersn, classnumber（termcourseid是通过termcoursemaster中的id获得, classnumber为-1则不限制）
    * 返回值true,false
 
-*  **`/acdemicdean/gettermteacher`**有更新
+*  **`/acdemicdean/gettermteacher`**> 有更新
    * 获取某课由谁来教，有哪些班级（termcourseid是通过termcoursemaster中的id获得）
    * 参数termcourseid
    * 返回值json
