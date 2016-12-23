@@ -67,7 +67,7 @@
    * 参数termcourseid
    * 返回值json
    * 举例：
-   * [{"id":1,"sn":"111","teaName":"王老师","className":"软工1班","classid":1},{"id":2,"sn":"111","teaName":"王老师","className":"软工2班"},"classid":1]
+   * [{"id":1,"sn":"111","teaName":"王老师","className":"软工1班","classid":1},{"id":2,"sn":"111","teaName":"王老师","className":"软工2班","classid":1}]
 
 *  `/acdemicdean/settermcourse`
    * 新增某学院某学期课程(给学院开课用)
