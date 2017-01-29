@@ -1,5 +1,10 @@
+*  `/admin/addcollege`
+   * 新增学院
+   * 参数collegename,collegeterm
+   * 返回值true,false
+
 *  `/admin/addteacher`
-   * 新增教师（批量添加入口稍后添加）
+   * 新增教师
    * 参数sn,name,password,collegeid
    * 返回值true,false
 
@@ -82,3 +87,12 @@
    * 参数collegeid
    * 返回值：字符串
    * 举例：2016-01
+
+
+*  `/admin/batchaddcollege（POST）`
+   * 批量上传学院
+   * 参数[formData]
+
+*  `/admin/batchaddteacher（POST）`
+   * 批量上传教师
+   * 参数[formData]
