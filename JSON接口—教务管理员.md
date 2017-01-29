@@ -1,5 +1,5 @@
 *  `/acdemicdean/addteacher`
-   * 新增教师（批量添加入口稍后添加）
+   * 新增本学院教师（批量添加入口稍后添加）
    * 参数sn,name,password
    * 返回值true,false
 
@@ -88,4 +88,11 @@
    * 举例：
    * ["2016-01","2016-02"]
 
+*  `/acdemicdean/batchaddcourse（POST）`
+   * 批量上传本学院课程
+   * 参数[formData]
+
+*  `/acdemicdean/batchaddteacher（POST）`
+   * 批量上传本学院教师
+   * 参数[formData]
 
